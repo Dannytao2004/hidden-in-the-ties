@@ -3,16 +3,16 @@ message: "Please cite the preprint if you use these findings."
 title: "Hidden in the Ties: Separating Order Effects and Completion Gains in Budgeted Citation Evaluation for Generative Search"
 authors:
   - family-names: Tao
-    given-names: Daniel
-version: "1.0.0"
+    given-names: Haojie
+version: "1.0.1"
 date-released: 2026-12-27
 url: "https://github.com/Dannytao2004/hidden-in-the-ties"
 preferred-citation:
   type: unpublished
   authors:
     - family-names: Tao
-      given-names: Daniel
+      given-names: Haojie
   title: "Hidden in the Ties: Separating Order Effects and Completion Gains in Budgeted Citation Evaluation for Generative Search"
   year: 2026
-  notes: "Preprint, version 1.0.0"
-  url: "https://github.com/Dannytao2004/hidden-in-the-ties/releases/tag/v1.0.0"
+  notes: "Preprint, version 1.0.1"
+  url: "https://github.com/Dannytao2004/hidden-in-the-ties/releases/tag/v1.0.1"

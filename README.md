@@ -1,8 +1,8 @@
 # Hidden in the Ties: Separating Order Effects and Completion Gains in Budgeted Citation Evaluation for Generative Search
 
-**Daniel Tao** · Preprint · 27 December 2026 (UTC) · Version 1.0.0 · Not peer reviewed
+**Haojie Tao (陶浩杰)** · Preprint · 27 December 2026 (UTC) · Version 1.0.1 · Not peer reviewed
 
-[Read the paper](paper.pdf) · [Version 1.0.0](https://github.com/Dannytao2004/hidden-in-the-ties/releases/tag/v1.0.0) · [Citation](CITATION.cff)
+[Read the paper](paper.pdf) · [Version 1.0.1](https://github.com/Dannytao2004/hidden-in-the-ties/releases/tag/v1.0.1) · [Citation](CITATION.cff)
 
 When an evaluator can open only two cited sources, does a change in the selected sources mean that two selection rules disagree about what matters?
 
@@ -24,6 +24,6 @@ The table uses a two-source budget and first-appearance tie-breaking. The last c
 
 ## Citation
 
-Tao, Daniel (2026). *Hidden in the Ties: Separating Order Effects and Completion Gains in Budgeted Citation Evaluation for Generative Search* Preprint, version 1.0.0. https://github.com/Dannytao2004/hidden-in-the-ties/releases/tag/v1.0.0
+Tao, Haojie (2026). *Hidden in the Ties: Separating Order Effects and Completion Gains in Budgeted Citation Evaluation for Generative Search* Preprint, version 1.0.1. https://github.com/Dannytao2004/hidden-in-the-ties/releases/tag/v1.0.1
 
 [SHA-256 checksums](SHA256SUMS) cover the files in this release.
